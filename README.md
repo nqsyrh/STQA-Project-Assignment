@@ -1,6 +1,6 @@
 # PyTodo Pro – Independent QA Evaluation
 
-**TEB3433 / TFB3433 Software Testing and Quality Assurance · Group Project · September 2026 · Universiti Teknologi PETRONAS**
+**TFB3433 Software Testing and Quality Assurance · Group Project · September 2026 · Universiti Teknologi PETRONAS**
 Lecturer: Dr. Abdullateef Oluwagbemiga Balogun
 
 We acted as an independent Software Quality Assurance team. We **did not modify** PyTodo Pro. We tested an unmodified copy, and every automated test uses a fresh temporary database.
